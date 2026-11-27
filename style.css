@@ -34,4 +34,109 @@
 
 .main-logo img {
     max-width: 100%;
+}.fotter {
+    width: 1200px;
+    margin: auto;
+    background: black;
 }
+
+.fotter-box {
+    width: 85%;
+    margin: auto;
+}
+
+.fotter-box-1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.fotter-box-2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.fotter-box-text-1 {
+    width: 32%;
+}
+
+.fotter-box-text-2 {
+    width: 32%;
+}
+
+.fotter-box-text-3 {
+    width: 32%;
+}
+
+.fotter-box-text-4 {
+    width: 32%;
+}
+
+.fotter-box-text-1 h1 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 22px;
+    color: white;
+}
+
+.fotter-box-text-1 p a {
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+}.fotter-box-text-2 h1 a {
+    font-size: 22px;
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+}.fotter-box-text-2 p a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}.fotter-box-text-3 h1 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 22px;
+    color: white;
+}
+
+.fotter-box-text-3 p a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}.fotter-box-text-4 h1 {
+    text-decoration: none;
+}
+
+.fotter-box-text-4 h1 a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+.text-1 {
+    width: 12%;
+}
+
+.text-2 {
+    width: 35%;
+}
+
+.text-3 {
+    width: 46%;
+}
+
+.text-2 h1 {
+    color: white;
+    font-size: 14px;
+}
+
+.text-3 h1 {
+    color: white;
+    font-size: 14px;
+}
+
+.text-1 img {
+    max-width: 100%;
+}
+
