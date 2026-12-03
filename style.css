@@ -139,4 +139,225 @@
 .text-1 img {
     max-width: 100%;
 }
+.africa {
+    width: 1200px;
+    margin: auto;
+}
 
+.africa-item {
+    width: 100%;
+}
+
+.africa-item-1 {width: 90%;text-align: center;margin-bottom: 55px;}
+
+.africa-item-1 h1 {
+    font-size: 35px;
+    text-transform: uppercase;
+    color: black;
+}
+
+.africa-item-1 h2 {
+    color: black;
+    font-size: 21px;
+}.africa-item-1 h2:after {
+    content: "";
+    width: 80px;
+    height: 3px;
+    display: block;
+    background-color: red;
+    margin: 15px auto;
+}
+.africa-item-2 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.africa-item-2-photo {
+    width: 45%;
+}
+
+.africa-item-2-text {
+    width: 48%;
+    padding: 50px 0px;
+}
+
+.africa-item-2-photo img {
+    max-width: 100%;
+}
+
+.africa-item-2-text h1 a {text-decoration: none;color: black;font-size: 30px;}
+
+h1 {}
+
+.africa-item-2-text h2 a {
+    font-size: 18px;
+}
+
+.africa-item-2-text h2 {
+    font-size: 21px;
+}
+.africa-item-3 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 56px;
+}
+
+.africa-item-3-text {
+    width: 48%;
+    padding: 50px 0px;
+}
+
+.africa-item-3-photo {
+    width: 45%;
+}
+
+.africa-item-3-photo img a {
+    max-width: 100%;
+}
+
+.africa-item-3-photo img {
+    max-width: 100%;
+}.africa-item-3-text h1 a {
+    text-decoration: none;
+    color: black;
+    font-size: 34px;
+}
+
+.africa-item-3-text h2 {
+    font-size: 21px;
+    color: black;
+}.africa-item-4 {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+}
+
+.africa-item-4-photos {
+    width: 45%;
+}
+
+.africa-item-4-text {
+    width: 45%;
+    padding: 20px 0px;
+}
+
+img {}
+
+.africa-item-4-photos img {
+    max-width: 100%;
+}
+
+.africa-item-4-text h1 a {
+    text-decoration: none;
+    color: black;
+    font-size: 45px;
+}
+
+.africa-item-4-text h2 a {
+    color: black;
+}.africa-item-4-text h2 a {
+    text-decoration: none;
+    font-size: 19px;
+}.main-photo {
+    width: 100%;
+    margin: auto;
+}
+
+.main-photo-box {
+    width: 1200px;
+    margin: auto;
+}.text-a {
+    position: absolute;
+    top: 30%;
+    width: 50%;
+    padding: 0px 163px;
+}.text-a h1 {
+    color: white;
+    font-size: 35px;
+}
+
+.text-a h2 {
+    color: white;
+    font-size: 25px;
+}.text-a h1 {
+    color: white;
+    font-size: 35px;
+}
+
+.text-a h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.text-a h2:before {
+}.meet-the-explorers {
+    width: 100%;
+}
+
+.meet-the-explorer-box {
+    width: 90%;
+    margin: auto;
+}
+
+.meet-the-explorer-box-text {
+    width: 100%;
+    text-align: center;
+}
+
+.meet-the-explorer-box-text h1 {
+    font-size: 27px;
+    text-transform: uppercase;
+}.meet-the-explorer-box-photo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.meet-the-explorer-box-photo-1 {
+    width: 23%;
+}
+
+.meet-the-explorer-box-photo-2 {
+    width: 23%;
+}
+
+.meet-the-explorer-box-photo-3 {
+    width: 23%;
+}
+
+.meet-the-explorer-box-photo-4 {
+    width: 23%;
+}
+
+.meet-the-explorer-box-photo-1 img {
+    max-width: 100%;
+}
+
+.meet-the-explorer-box-photo-2 img {
+    max-width: 100%;
+}
+
+.meet-the-explorer-box-photo-3 img {
+    max-width: 100%;
+}
+
+.meet-the-explorer-box-photo-4 img {
+    max-width: 100%;
+}.meet-the-explorer-box-photo-1 h1 a {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.meet-the-explorer-box-photo-1 h2 a {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+}
