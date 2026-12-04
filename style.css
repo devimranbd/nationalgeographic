@@ -360,4 +360,79 @@ img {}
     text-decoration: none;
     color: black;
     font-size: 13px;
+}.latest-stories {
+    width: 1200px;
+    margin: auto;
+}
+
+.latest-stories-box {
+    width: 90%;
+    margin: auto;
+}
+
+.latest-stories-box-1 {
+    width: 100%;
+    text-align: center;
+}
+
+.latest-stories-box-1 h1 {
+    text-transform: uppercase;
+    font-size: 30px;
+}.latest-stories-box-2 {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.latest-stories-box-2-a {
+    width: 45%;
+    position: relative;
+}
+
+.latest-stories-box-2-b {
+    width: 45%;
+}
+
+.latest-stories-box-2-a img {
+    max-width: 100%;
+}
+
+.latest-stories-box-2-b img {
+    max-width: 100%;
+}
+
+.text {
+    position: absolute;
+    width: 70%;
+    top: 149px;
+    /* text-align: center; */
+    left: 20px;
+}
+
+.text h1 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: lightgoldenrodyellow;
+    font-size: 20px;
+}
+
+.text  h2 a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+.latest-stories-box-2-b h1 a {
+    color: black;
+    font-size: 21px;
+    text-decoration: none;
+    text-transform: uppercase;
+    /* left: 27px; */
+}
+
+.latest-stories-box-2-b h2 a {
+    font-size: 23px;
+    text-decoration: none;
+    color: black;
 }
