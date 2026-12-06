@@ -363,6 +363,7 @@ img {}
 }.latest-stories {
     width: 1200px;
     margin: auto;
+    margin-bottom: 25px;
 }
 
 .latest-stories-box {
@@ -435,4 +436,126 @@ img {}
     font-size: 23px;
     text-decoration: none;
     color: black;
+}.exclusive {
+    width: 1200px;
+    margin: auto;
+}
+
+.exclusive-box {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.exclusive-photo-1 {
+    width: 30%;
+}.exclusive-photo-2 {
+    width: 30%;
+}
+
+.exclusive-photo-1 img {
+    max-width: 100%;
+}
+
+.exclusive-photo-2 img {
+    max-width: 100%;
+}.exclusive-photo-1 h1 {
+    font-size: 20px;
+    text-transform: uppercase;
+    padding: 0px 10px;
+    color: black;
+}.exclusive-photo-1 h2 {
+    font-size: 24px;
+    color: black;
+    padding: 0px 10px;
+}.exclusive-photo-1 h2 {
+    font-size: 24px;
+    color: black;
+    padding: 0px 10px;
+}
+
+
+
+
+.exclusive-photo-2 h1 ul {
+    list-style: none;
+    display: flex;
+}
+
+.exclusive-photo-2 h1 ul li a {
+    font-size: 17px;
+    color: black;
+    text-decoration: none;
+    display: block;
+    padding: 0px 10px;
+    text-transform: uppercase;
+}
+
+.exclusive-photo-2 h2 {
+    font-size: 16px;
+    padding: 0px 50px;
+    color: black;
+}.imagineer-joe {
+    width: 1200px;
+    margin: auto;
+}
+
+.imagineer-joe-box {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.imagineer-joe-box-menu {
+    width: 60%;
+}
+
+.imagineer-joe-box-add {
+    width: 38%;
+    background: black;
+    height: 200px;
+}.imagineer-joe {
+    width: 1200px;
+    margin: auto;
+}
+
+.imagineer-joe-box {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.imagineer-joe-box-menu {
+    width: 60%;
+}
+
+.imagineer-joe-box-add {
+    width: 38%;
+    background: black;
+    height: 200px;
+}
+
+.imagineer-joe-box-photo-1 {
+    width: 100%;
+    position: relative;
+}
+
+.imagineer-joe-box-photo-1 img {
+    max-width: 100%;
+}
+
+.w-box {
+    position: absolute;
+    top: 63%;
+    left: 26px;
+}
+
+.w-box h1 {
+    font-size: 14px;
+    color: whitesmoke;
+}
+
+.w-box h2 {
+    font-size: 15px;
+    color: cornflowerblue;
 }
