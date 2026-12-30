@@ -558,4 +558,190 @@ img {}
 .w-box h2 {
     font-size: 15px;
     color: cornflowerblue;
+}.history-box {
+    width: 1200px;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.history-box-item {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.history-box-item-1 {
+    width: 55%;
+    position: relative;
+}
+
+.history-box-item-2 {
+    width: 40%;
+    border: 1px solid black;
+}
+
+.text-box {
+    position: absolute;
+    top: 198px;
+    left: 65px;
+    width: 80%;
+    border-left: 3px solid red;
+    padding-left: 19px;
+    height: 189px;
+}
+
+.text-box h1 {
+    color: white;
+}
+
+.text-box h2 {
+    color: white;
+}.history-box-item h1 img {
+    max-width: 100%;
+}
+
+.history-box-item-1 img {
+    max-width: 100%;
+}
+
+
+
+.history-box-item-2 h2 a {
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+}
+
+.history-box-item-2 h3 a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}.architectural {
+    width: 1200px;
+    margin: auto;
+}
+
+.architectural-box {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.architectural-box-1 {
+    width: 32%;
+    border: 1px solid black;
+}
+
+.architectural-box-2 {
+    width: 32%;
+    border: 1px solid black;
+}
+
+.architectural-box-3 {
+    width: 32%;
+    border: 1px solid black;
+}
+
+.architectural-box-1 a img {
+    max-width: 100%;
+}
+
+.architectural-box-2 a img {
+    max-width: 100%;
+}
+
+.architectural-box-3 a img {
+    max-width: 100%;
+}
+
+.architectural-box-1 h1 a {
+    text-decoration: none;
+    font-size: 30px;
+    color: black;
+}
+
+.architectural-box-1 h2 a {
+    font-size: 24px;
+    color: black;
+    text-decoration: none;
+}
+
+.architectural-box-2 h1 a {
+    font-size: 30px;
+    color: black;
+    text-decoration: none;
+}
+
+.architectural-box-2 h2 a {
+    text-decoration: none;
+    color: black;
+    font-size: 24px;
+}.architectural-box-3 h1 a {
+    font-size: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.architectural-box-3 h2 a {
+    font-size: 24px;
+    color: black;
+    text-decoration: none;
+}.stones {
+    width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.stones h1 a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 27px;
+    color: black;
+}
+
+.stones h2 a {
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}.national {
+    width: 1200px;
+    margin: auto;
+}
+
+.national-box-photo {
+    width: 55%;
+}
+
+.national-box-text {
+    width: 40%;
+}
+
+.national-box {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    border: 1px solid black;
+}
+
+.national-box-photo img {
+    max-width: 100%;
+}
+
+.national-box-text h1 a {
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+}
+
+.national-box-text h2 a {
+    text-decoration: none;
+    font-size: 26px;
+    color: black;
+}
+
+.national-box-text h3 a {
+    font-size: 23px;
+    text-decoration: none;
+    color: black;
 }
